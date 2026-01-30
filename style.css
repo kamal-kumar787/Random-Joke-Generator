@@ -1,0 +1,27 @@
+*{
+    font-family: 'Mulish', sans-serif;
+}
+.container{
+    width: 450px;
+    padding: 22px;
+    color: white;
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 3%;
+    background-color: rgb(34, 131, 131);
+    border-radius: 40px;
+}
+
+button{
+    width: 130;
+    height: 38px;
+    background-color: rgb(142, 3, 3);
+    color: white;
+    outline: none;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 24px;
+}
+img{
+    width: 20%;
+}
